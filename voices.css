@@ -98,3 +98,18 @@
   color: darkred;
   font-size: 40px;
 }
+
+@font-face {
+    font-family: 'anhela';
+    src: url('fonts/characters/anhela.ttf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+.voice-anhela {
+  font-family: 'anhela';
+  color:DarkMagenta;
+  font-size: 40px;
+}
+

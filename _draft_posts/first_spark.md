@@ -1,0 +1,2 @@
+
+How did it all began? I ask this question a lot. How did my life began? Was there really something before it (people are telling me yes, but how)? And in general, how can things not be and then suddenly start being, and then not be again. These are questions that I asked myself all the time. They made me feel really small. But not in a bad way. I felt good when coming to terms with my, albeit insignificant, role in all this.
