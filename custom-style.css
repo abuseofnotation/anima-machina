@@ -1,26 +1,24 @@
 /* GENERAL STUFF */
 
-@font-face {
-    font-family: 'source';
-    src: url('fonts/source-sans-pro/SourceSansPro-Regular.otf') format('opentype');
-    font-weight: normal;
-    font-style: normal;
+:root {
+  --color: #57a445; } body { font-size: 25px;
+  font-family: "MellSans", sans-serif;
 }
 
-@font-face {
-    font-family: 'source-light';
-    src: url('fonts/source-sans-pro/SourceSansPro-ExtraLight.otf') format('opentype');
-    font-weight: normal;
-    font-style: normal;
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'MellMono', sans-serif;
+  font-style: italic;
+  font-weight: normal;
 }
 
-body {
-  font-family: 'source';
+h2 {
+  font-size:50px;
 }
 
-h1, h2, h3, h4 {
-  font-family: 'source-light';
+h3 {
+  font-size:30px;
 }
+
 .header {
   text-align: center;
   background-color: black;
@@ -29,18 +27,7 @@ h1, h2, h3, h4 {
 .book-title {
   text-align: center;
 }
-.header h1 {
-  font-size: 50px;
-}
 
-.chapter-image {
-  width: 40%;
-  border: 1px solid black;
-  margin-left: auto;
-  margin-right: auto;
-  display: block;
-  image-rendering: pixelated;
-}
 
   @font-face {
       font-family: 'typewriter';
@@ -77,7 +64,7 @@ h1, h2, h3, h4 {
 
 .note {
   border-left: none;
-  padding: 10px;
+  font-family: 'maxim';
 }
 
 .note:before {
@@ -87,7 +74,6 @@ h1, h2, h3, h4 {
 
 
 .chapter-one {
-
   font-family: 'typewriter';
   font-weight: bold;
 

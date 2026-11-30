@@ -1,19 +1,36 @@
  [class*="voice"] {
   /* display:block; */
-  font-size: 25px;
+  font-size: 40px;
   font-family: 'generic';
   color: blue;
+  line-height: 1.5;
+  margin: 10px;
  }
 
+
 @font-face {
-    font-family: 'alex';
-    src: url('fonts/characters/alex.ttf') format('opentype');
+    font-family: 'father';
+    src: url('fonts/characters/father.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
 }
+
+.voice-father {
+  font-family: 'father';
+  font-size: 35px;
+  color: dark-gray;
+}
+
+@font-face {
+    font-family: 'alex';
+    src: url('fonts/characters/alex.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 .voice-alex {
   font-family: 'alex';
-  font-size: 18px;
+  font-size: 20px;
   color: green;
 }
 
@@ -27,11 +44,13 @@
 .voice-maxim {
   font-family: 'maxim';
   color: black;
+  font-size: 30px;
 }
 
 .voice-x {
   font-family: 'maxim';
   color: black;
+  font-size: 30px;
 }
 
 @font-face {
@@ -43,6 +62,7 @@
 
 .voice-anna {
   font-family: 'anna';
+  font-size: 30px;
 }
 
 
@@ -55,9 +75,8 @@
 
 .voice-cathy {
   font-family: 'cathy';
+  font-size: 30px;
 }
-
-
 
 @font-face {
     font-family: 'generic';
@@ -66,3 +85,16 @@
     font-style: normal;
 }
 
+@font-face {
+    font-family: 'curious';
+    src: url('fonts/characters/curious.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+.voice-curious {
+  font-family: 'curious';
+  color: darkred;
+  font-size: 40px;
+}

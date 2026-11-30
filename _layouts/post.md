@@ -1,9 +1,9 @@
 ---
 layout: default
 ---
-        <h1>{{page.title}}</h1>
-        <h2>{{page.date | date_to_string}}</h2>
-        <h2>{{page.subtitle}}</h2>
+        <h2>{{page.title}}</h1>
+        <h3>{{page.date | date_to_string}}</h3>
+        <h3>{{page.subtitle}}</h3>
 
         <div class="prev-next">
         {% if page.previous.url %}
