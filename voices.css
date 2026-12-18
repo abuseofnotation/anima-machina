@@ -51,6 +51,9 @@
   font-family: 'maxim';
   color: black;
   font-size: 30px;
+  span {
+    background: url('assets/dont-fear/characters/x.svg');
+  }
 }
 
 @font-face {
@@ -97,7 +100,11 @@
   font-family: 'curious';
   color: darkred;
   font-size: 40px;
+  span {
+    background: url('assets/dont-fear/characters/curious.svg');
+  }
 }
+
 
 @font-face {
     font-family: 'anhela';
