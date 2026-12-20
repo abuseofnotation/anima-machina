@@ -108,7 +108,7 @@
 
 @font-face {
     font-family: 'anhela';
-    src: url('fonts/characters/anhela.ttf') format('opentype');
+    src: url('fonts/characters/anhela.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
 }
@@ -117,6 +117,6 @@
 .voice-anhela {
   font-family: 'anhela';
   color:DarkMagenta;
-  font-size: 40px;
+  font-size: 50px;
 }
 
