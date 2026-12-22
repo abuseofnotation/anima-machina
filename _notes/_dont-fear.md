@@ -1,4 +1,3 @@
-<<<<<<< HEAD:_notes/_dont-fear.md
 Characters
 
 
@@ -7,51 +6,6 @@ Plots
 - Anton joins "Food not bombs"
 - X goes is in love with a friend of Yana's
 - 
-
-
-"Looks like things are getting tangled again, huh?" Anton smiled, as if it gave him pleasure to watch new and new problems appearing before me.
-
-"What's so funny about that?" I asked irritably.
-
-"Nothing," he said, but didn't stop smiling.
-
-"Frankly, you know what. I mean..." I stood up to look for my jacket with my eyes. "I want to solve this myself."
-
-"Is there a problem?"
-
-"I just want to go out and get some air..."
-
-"But why? Engineer-boy... What's the problem?"
-
-"Stay sober for a day and you'll understand!"
-
-
-
-And the image of the superman, described by Nietzsche, is one of the greatest myths of the 20th century. The heroes of Ayn Rand, who never doubt themselves and their goals, are also a myth. Because fanatics and careerists will never have abilities that can match their self-confidence. The true striving for self-improvement does not come from an ambition to be better, but from the realization of how pitiful we actually are. And true understanding is nothing other than reverence for that which we cannot...
-
----
-
-We will have to stop and wait. A group of children will pass by us – about twenty kids aged between eight and ten. They will be holding hands in pairs and walking in a line, as if they were links of some huge caterpillar. And in the place of the caterpillar's head – an adult woman (apparently a teacher) will try to maintain order in this whole mess, applying the old polished techniques: "Everyone look after your buddy! Don't get lost! Ivcho, why are you gaping!"
-"Brother, do you see her?" – The Little Engineer will say. That's Bаeva. Our Bulgarian teacher."
-"Which one was she?"
-"Don't you remember? The one who constantly said I had a problem with concentration."
-"I don't remember her."
-"And those two boys there? Could they be us two?"
-The woman will shout loudly enough to be heard even by the farthest pairs of children. We will also hear what she says:
-"These, children, are typical American beatniks from the sixties." She will point to the hippie camp we found at the beginning of our journey. "They live in communes, separate from civilization, and travel continuously in search of the meaning of life."
-The children will look dully at the people dressed in colorful clothes.
-"And these are our ancestors." The woman will point to the fortress we also passed. "They worshiped the god Tangra. Tangra in our language means Sun. They believed he was the source of their strength."
-I finally remembered this teacher.
-"And this," she will point to the hunters. "A group of men who have gone out to kill animals. Killing, of course, is a very bad thing, but their hobby makes them feel they have power over nature and helps them be strong during the rest of the time."
-The children will start whispering to each other. Then the teacher will point to a man, about 30 years old, who will be sitting on the grass with headphones stuck in his ears, watching some movie on his portable device.
-"And do you see this person? Movies and the Internet help him cope with stress. There he sees something familiar, made-up. But we must not forget that movies are more important than real life."
-Along the way, the teacher will continue to briefly explain each of the inhabitants of this meadow. A little before leaving, she will make her conclusion:
-"And remember, children. Each of these people has their own way of surviving. And when you grow up, you can also choose any of these ways. You will be able to rely on your entertainments –" The woman will point to the family. "On your faith." – She will point to the bivouac with the fires. "Or on whatever else you want. Just remember one thing: Never be like, that guy over there."
-And she will point to me.
-"This one really spoke her mind." – The Little Engineer will look around, as if someone patted him on the shoulder and then ran away.
-"Take it easy. The kids who have a chance of becoming like me wouldn't have listened to the teacher anyway."
-"Unfortunately, you're right."
-"Come on now. Lead me to whatever we're headed for, whatever it is."
 
 ----------
 

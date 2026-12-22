@@ -1,6 +1,6 @@
 ---
 title: Confusion breeds clarity
-aka: The facility
+aka: Facility
 layout: post
 summary: P and NP / Packing my whole life into a backpack / Alex, who looks just like me / Alex's invitation as a carte blanche / Anna jumps out of the window / "What are you in for?" / Making the conformist choice / My parents on dropping college / 
 ---
